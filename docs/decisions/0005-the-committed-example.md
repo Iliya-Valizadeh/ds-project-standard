@@ -4,7 +4,7 @@ Date: 2026-09-25. Status: accepted.
 
 ## Context
 
-PORTFOLIO_PLAN.md section 5.1 asks for an example project under `examples/`, made from
+PORTFOLIO_PLAN.md section 5.1 asks for an example project under `examples/`, made from <!-- not-a-claim -->
 the template and tested in CI. It proves that the template works. The example must stay
 equal to what the template makes today. If someone changes the template and forgets
 the example, or edits the example by hand, a check has to fail.

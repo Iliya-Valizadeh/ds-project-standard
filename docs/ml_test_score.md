@@ -34,7 +34,7 @@ a linear model and reports the error of each with a bootstrap interval. The code
 tools and render the template.
 
 State on 2026-10-26: CI (continuous integration, the checks GitHub runs on every push)
-runs all of these tests, and CI run 40350257373 on `main` passed. A test that CI runs
+runs all of these tests, and CI run 40350257373 on `main` passed. A test that CI runs <!-- not-a-claim -->
 earns a full point. A test done by hand still earns half a point.
 
 ## Summary

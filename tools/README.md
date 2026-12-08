@@ -19,7 +19,7 @@ finds a problem, it prints where it is and the build stops.
 | `lychee.toml` | Settings for lychee, which checks links to other websites | lychee |
 | `readme_sections.py` | Writes the README skeleton, checks the section order, and keeps the repo map table up to date | Python only |
 
-The grade limits come from section 3.3 of the portfolio plan. The limits and the
+The grade limits come from section 3.3 of the portfolio plan. The limits and the <!-- not-a-claim -->
 number rules are written at the top of each script, so the script is the single
 source for how it works.
 
