@@ -25,7 +25,7 @@ left out, because numpy's least squares solver is enough here and keeps installs
 The rendered `reports/metrics.json` and `reports/figures/mae_by_model.png` are
 committed in the template. They came from running `python -m <package>.evaluate` in a
 freshly rendered project. A test in each generated repo runs the evaluation again and
-fails if the committed metrics differ by more than the rounding step (0.0001).
+fails if the committed metrics differ by more than the rounding step (0.0001). <!-- not-a-claim -->
 
 ## Consequences
 

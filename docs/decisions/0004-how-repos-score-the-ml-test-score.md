@@ -4,11 +4,11 @@ Date: 2026-09-25. Status: accepted.
 
 ## Context
 
-Plan section 5.1 asks each repo to score itself against Breck et al.'s ML Test Score
+Plan section 5.1 asks each repo to score itself against Breck et al.'s ML Test Score <!-- not-a-claim -->
 in `docs/ml_test_score.md`. The paper gives half a point for a test done by hand and
 one point for a test that is automated and runs again on every change. This repo is
 not on GitHub yet, so CI has never run. The template's worked example is a toy model
-with no live service. The claims check flags decimals such as "0.5" that have no row
+with no live service. The claims check flags decimals such as "0.5" that have no row <!-- not-a-claim -->
 in `CLAIMS.md`.
 
 ## Options
