@@ -6,6 +6,13 @@ git tag.
 
 ## [Unreleased]
 
+### Added
+
+- This repo's own docs now pass its checks. `CLAIMS.md`, `docs/whats_weak.md` and
+  `tests/test_repo_docs.py` run the writing, claims, readability, link and README checks
+  on them.
+- The README opens with what the checks enforce and one failing example.
+
 ## [1.2] - 2026-10-29
 
 ### Changed

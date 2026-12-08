@@ -9,6 +9,26 @@ project gets the same docs, the same tests and the same checks in CI. The checks
 build when a number has no source, when a page is hard to read, or when a link is
 broken.
 
+## What it enforces
+
+| Check | Stops the build when |
+|---|---|
+| Claims | A number in the docs has no row in `CLAIMS.md`, or a row does not match its source file |
+| Writing style | A page has puffery words, em dashes, bold lead-ins or title-case headings |
+| Readability | The "In plain words" section or the rest of a page reads above its grade limit |
+| Links | A link to a local file or a heading inside it is broken |
+| README order | The README sections are out of order or the repo map is stale |
+
+Example: a README line `Our robust model reaches 93% accuracy` fails two checks, and
+each exits with code 1.
+
+```text
+== README.md: 1 flags, 0 bold spans
+     3 puffery word: robust
+README.md:3: 93% is not in CLAIMS.md
+claims check: 1 problem(s)
+```
+
 ## Try it
 
 You need [uv](https://docs.astral.sh/uv/) and [Copier](https://copier.readthedocs.io/).
@@ -32,6 +52,10 @@ uv sync
 uv run pytest
 uv run python scripts/example.py check --eval
 ```
+
+`uv run pytest` also runs the writing, claims, readability, link and README checks on
+this repo's own docs (`tests/test_repo_docs.py`), so a docs slip fails locally and in
+CI. The web link check needs [lychee](https://lychee.cli.rs/) and runs in CI only.
 
 ## Result
 
@@ -75,6 +99,7 @@ flowchart LR
 ## What's weak
 
 - `STANDARD.md` is still a draft. I have not yet edited it into my own words.
+  The full ranked list is in [`docs/whats_weak.md`](docs/whats_weak.md).
 - The worked example is a toy on synthetic data. It proves the files and checks work
   together, not that any model is good.
 - The readability check uses a reading-grade formula. Such formulas count words and
@@ -94,6 +119,7 @@ flowchart LR
 | Path | What it holds |
 |---|---|
 | `.github/` | CI workflows and GitHub settings |
+| `CLAIMS.md` | Every number in the docs, with its source file and command |
 | `copier.yml` | Copier questions and the task that runs after generation |
 | `docs/` | Decision records, the ML Test Score self-assessment and the social preview |
 | `examples/` | A repo made from the template, checked for drift in CI |
